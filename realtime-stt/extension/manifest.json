@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Audio STT & Translation",
+  "version": "1.0",
+  "description": "Captures active tab audio, sends to local STT server, and speaks translated text.",
+  "permissions": [
+    "tabCapture",
+    "activeTab",
+    "offscreen"
+  ],
+  "host_permissions": [
+    "ws://localhost:8080/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Start Translation",
+    "default_popup": "popup.html"
+  }
+}

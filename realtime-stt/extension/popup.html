@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { font-family: sans-serif; width: 220px; padding: 10px; margin: 0; }
+    h2 { font-size: 16px; margin-top: 0; margin-bottom: 10px; }
+    .control-group { margin-bottom: 12px; }
+    label { font-size: 12px; font-weight: bold; display: block; margin-bottom: 4px; }
+    select, button { width: 100%; padding: 6px; font-size: 13px; }
+    button { background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; }
+    button.stop { background-color: #dc3545; }
+    #status { font-weight: bold; color: #555; text-align: center; font-size: 12px; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <h2>Real-time Translator</h2>
+  
+  <div class="control-group">
+    <label for="langSelect">Target Language</label>
+    <select id="langSelect">
+      <option value="en">English (en)</option>
+      <option value="es" selected>Spanish (es)</option>
+      <option value="hi">Hindi (hi)</option>
+      <option value="fr">French (fr)</option>
+    </select>
+  </div>
+
+  <div class="control-group">
+    <button id="toggleBtn">Start Translation</button>
+  </div>
+  
+  <div id="status">Status: Stopped</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
